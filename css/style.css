@@ -1,0 +1,85 @@
+:root {
+  --ink: #14263a;
+  --accent: #0f6e6e;
+  --accent-dark: #0b5555;
+  --paper: #f1f4f7;
+  --line: #d5dde5;
+  --danger-bg: #fdecec;
+  --danger: #b42318;
+}
+
+body {
+  font-family: "IBM Plex Sans Arabic", Tahoma, "Segoe UI", sans-serif;
+  background: var(--paper);
+  color: var(--ink);
+  line-height: 1.8;
+}
+
+.app-header {
+  background: var(--ink);
+  color: #fff;
+  padding: 1.75rem 0;
+}
+.header-sub { color: #b9c6d3; }
+
+.panel {
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 1.5rem;
+}
+.panel-title {
+  font-weight: 700;
+  margin-bottom: 1.1rem;
+  padding-bottom: .6rem;
+  border-bottom: 2px solid var(--accent);
+}
+
+.form-control:focus {
+  border-color: var(--accent);
+  box-shadow: 0 0 0 .2rem rgba(15, 110, 110, .2);
+}
+
+.btn-primary {
+  background: var(--accent);
+  border-color: var(--accent);
+}
+.btn-primary:hover, .btn-primary:focus {
+  background: var(--accent-dark);
+  border-color: var(--accent-dark);
+}
+.btn-outline-dark { border-color: var(--ink); color: var(--ink); }
+.btn-outline-dark:hover { background: var(--ink); color: #fff; }
+
+/* صندوق الأخطاء: فارغ في البداية ويظهر عند وجود خطأ */
+.error-box {
+  color: var(--danger);
+  background: var(--danger-bg);
+  border: 1px solid #f3b8b3;
+  border-radius: 8px;
+  padding: .65rem .9rem;
+  font-weight: 500;
+}
+.error-box:empty { display: none; }
+
+.students-box ul { list-style: none; margin: 0; padding: 0; }
+.students-box li {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: .55rem 0;
+  border-bottom: 1px solid var(--line);
+}
+.students-box li:last-child { border-bottom: 0; }
+.student-meta { color: #5b6b7b; font-size: .9rem; white-space: nowrap; }
+
+.empty-note { color: #6b7a89; }
+
+.report-stat {
+  background: var(--paper);
+  border-radius: 8px;
+  padding: .75rem 1rem;
+  height: 100%;
+}
+.report-stat strong { display: block; font-size: 1.5rem; color: var(--accent); }
+.report-names { margin: 1rem 0 0; padding-inline-start: 1.2rem; }
